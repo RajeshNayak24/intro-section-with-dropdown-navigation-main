@@ -1,0 +1,197 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    font-family: "Epilogue", sans-serif;
+}
+
+.navbar_menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.75rem 1rem;
+}
+
+.items {
+    display: flex;
+    gap: 2rem;
+}
+
+.menu {
+    display: none;
+}
+
+
+.navbar_items {
+    display: flex;
+    gap: 2rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    list-style: none;
+}
+
+.links {
+    text-decoration: none;
+    color: hsl(0, 0%, 41%);
+}
+
+.down {
+    transition: .3s;
+}
+
+.list_items:hover .down {
+    transform: rotate(180deg);
+}
+
+.list_items {
+    position: relative;
+}
+
+.links:hover {
+    color: blueviolet;
+}
+
+.dropdown_content {
+    display: none;
+    position: absolute;
+    top: 1.5rem;
+    left: 2rem;
+    min-width: 230%;
+    padding: 0.85rem;
+    background-color: #ffff;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    border-radius: 5px;
+}
+
+.dropdown_content .dropdown_list {
+    list-style: none;
+    padding: 5px;
+}
+
+.dropdown_content .dropdown_list:hover {
+    background: rgb(191, 189, 189);
+}
+
+.list_items:hover .dropdown_content {
+    display: block;
+}
+
+.access_btns {
+    display: flex;
+    gap: 1rem;
+}
+
+.btn {
+    padding: 0.5rem 1rem;
+    background-color: #ffff;
+    color: hsl(0, 0%, 41%);
+    font-size: 0.75rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn_login {
+    border: none;
+}
+
+.btn_signup {
+    border-radius: 0.8rem;
+    border-color: hsl(0, 0%, 41%);
+}
+
+.component {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.main_section {
+    max-width: 1000px;
+    display: flex;
+    align-items: center;
+    padding: 1.5rem 2rem;
+    gap: 2rem;
+}
+
+.desc {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+}
+
+.desc .title {
+    font-size: 5.1rem;
+    font-weight: 600;
+    line-height: 0.9em;
+}
+
+.desc .title_desc {
+    color: hsl(0, 0%, 41%);
+    font-size: 1rem;
+    font-weight: 300;
+}
+
+.learn_more {
+    width: 28%;
+    padding: 1rem;
+    border: 1px solid black;
+    background: hsl(0, 0%, 8%);
+    color: hsl(0, 0%, 98%);
+    border-radius: 0.8rem;
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.05rem;
+}
+
+.learn_more:hover {
+    background-color: #ffff;
+    color: black;
+}
+
+.hero_image {
+    max-width: 100%;
+    height: auto;
+}
+
+.footer_bar {
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+    padding: 1rem 2rem;
+    margin-bottom: -8rem;
+}
+
+.imge {
+    width: 23%;
+}
+
+.audiophile {
+    width: 15%;
+}
+
+
+@media (max-width:768px) {
+    .menu {
+        display: block;
+    }
+
+    .list_items {
+        display: none;
+    }
+
+    .main_section {
+        flex-direction: column-reverse;
+    }
+}
+
+.links:focus-visible,
+.btn:focus-visible,
+.learn_more:focus-visible {
+    outline: 2px solid blueviolet;
+    outline-offset: 3px;
+}

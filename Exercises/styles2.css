@@ -1,0 +1,106 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    font-family: "Epilogue", sans-serif;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.75rem 1.5rem;
+}
+
+.items {
+    display: flex;
+    gap: 2rem;
+}
+
+.navbar_items {
+    font-size: 0.75rem;
+    font-weight: 600;
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+    color: hsl(0, 0%, 41%);
+}
+
+.dropdown_btn {
+    text-decoration: none;
+    color: hsl(0, 0%, 41%);
+}
+
+.dropdown {
+    position: relative;
+}
+
+.navbar_items .dropdown-content {
+    display: none;
+    position: absolute;
+    top: 2rem;
+    left: 1rem;
+    background-color: #ffffff;
+    list-style-type: none;
+    min-width: 200%;
+    border-radius: 10px;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    gap: 1rem;
+}
+
+.dropdown-content .icons {
+    text-decoration: none;
+    display: flex;
+    gap: 1rem;
+}
+
+.dropdown-content li {
+    padding: 12px;
+}
+
+.dropdown-content li:hover {
+    background: grey;
+}
+
+
+.down {
+    transition: .3s;
+}
+
+.dropdown:hover .down {
+    transform: rotate(180deg);
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+.dropdown_btn:hover {
+    color: blueviolet;
+}
+
+.access_btn {
+    display: flex;
+    gap: 2rem;
+}
+
+.btn {
+    padding: 0.5rem 1rem;
+    background-color: #ffff;
+    color: hsl(0, 0%, 41%);
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.btn_login {
+    border: none;
+}
+
+.btn_signup {
+    border-radius: 0.8rem;
+    border-color: hsl(0, 0%, 41%);
+}
